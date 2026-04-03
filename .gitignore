@@ -1,0 +1,12 @@
+# Fichiers compilés JavaScript
+*.js
+*.js.map
+
+# Dossier de compilation TypeScript
+dist/
+
+# Node modules (si jamais)
+node_modules/
+
+# Logs
+*.log
